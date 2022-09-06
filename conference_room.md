@@ -1,0 +1,1 @@
+![conference_room](https://github.com/dabbrata/Video-conferancing/blob/main/interface_images/conferencing.jpg)
