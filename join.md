@@ -1,0 +1,1 @@
+![joining_code_screen](https://github.com/dabbrata/Video-conferancing/blob/main/interface_images/joining_code.jpg)
